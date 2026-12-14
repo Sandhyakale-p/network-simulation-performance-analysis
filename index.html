@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Network Simulation and Performance Analysis</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #263449;
+  line-height: 1.7;
+}
+header {
+  background: #102b50;
+  color: white;
+  text-align: center;
+  padding: 65px 20px;
+}
+header h1 { font-size: 34px; margin: 0 0 12px; }
+header p { color: #d8e8ff; }
+nav {
+  background: #173b68;
+  padding: 15px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  font-size: 14px;
+}
+.container {
+  max-width: 1050px;
+  margin: auto;
+  padding: 25px 18px;
+}
+section {
+  background: white;
+  padding: 25px;
+  margin: 22px 0;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #0000000d;
+}
+h2 { color: #174b80; }
+h3 { color: #24649d; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+  gap: 15px;
+}
+.card {
+  background: #edf4fc;
+  padding: 18px;
+  border-radius: 10px;
+}
+.card h3 { margin-top: 0; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  border: 1px solid #d6dfeb;
+  padding: 12px;
+  text-align: left;
+}
+th { background: #e5effa; }
+footer {
+  background: #102b50;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+@media(max-width:600px) {
+  header h1 { font-size: 26px; }
+  nav a { display: inline-block; margin: 5px; }
+  section { padding: 17px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Network Simulation and Performance Analysis</h1>
+<p>A Study of Network Topologies, Protocols and Performance</p>
+<p>Placement Year Project | Computer Science</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#objectives">Objectives</a>
+<a href="#topologies">Topologies</a>
+<a href="#tools">Tools</a>
+<a href="#protocols">Protocols</a>
+<a href="#analysis">Analysis</a>
+<a href="#conclusion">Conclusion</a>
+</nav>
+
+<div class="container">
+
+<section id="about">
+<h2>About the Project</h2>
+<p>
+Network Simulation and Performance Analysis focuses on designing
+and testing different network topologies in a simulated environment.
+The project studies how network structure, traffic conditions and
+communication protocols influence network performance.
+</p>
+<p>
+The project aims to evaluate network performance using packet loss,
+delay, bandwidth and throughput measurements.
+</p>
+</section>
+
+<section>
+<h2>Problem Statement</h2>
+<p>
+Choosing a network layout without evaluating its behaviour may
+result in inefficient performance. Network congestion, delay,
+packet loss and available bandwidth can affect communication.
+This project aims to compare network designs through simulation
+and performance measurements.
+</p>
+</section>
+
+<section id="objectives">
+<h2>Aim and Objectives</h2>
+<p><strong>Aim:</strong> To design and simulate different network
+topologies, measure their performance and compare TCP and UDP
+communication.</p>
+<ul>
+<li>Design different network topologies.</li>
+<li>Configure routers, switches and computers.</li>
+<li>Measure network performance.</li>
+<li>Analyse packet loss, delay, bandwidth and throughput.</li>
+<li>Compare TCP and UDP communication.</li>
+<li>Recommend suitable network designs.</li>
+</ul>
+</section>
+
+<section id="topologies">
+<h2>Network Topologies</h2>
+<div class="cards">
+<div class="card">
+<h3>Star Topology</h3>
+<p>All devices connect to a central hub or switch.</p>
+</div>
+<div class="card">
+<h3>Bus Topology</h3>
+<p>All devices share a common communication cable.</p>
+</div>
+<div class="card">
+<h3>Ring Topology</h3>
+<p>Devices connect in a circular network structure.</p>
+</div>
+<div class="card">
+<h3>Mesh Topology</h3>
+<p>Devices connect through multiple network paths.</p>
+</div>
+</div>
+</section>
+
+<section id="tools">
+<h2>Technologies and Tools</h2>
+<div class="cards">
+<div class="card">
+<h3>Cisco Packet Tracer</h3>
+<p>To design and simulate network topologies.</p>
+</div>
+<div class="card">
+<h3>GNS3 / NS-3</h3>
+<p>To build and test network simulation scenarios.</p>
+</div>
+<div class="card">
+<h3>Wireshark</h3>
+<p>To inspect network packets and protocol behaviour.</p>
+</div>
+<div class="card">
+<h3>Python / MATLAB</h3>
+<p>To process measurements and create performance charts.</p>
+</div>
+</div>
+</section>
+
+<section id="protocols">
+<h2>TCP and UDP Comparison</h2>
+<table>
+<tr>
+<th>TCP</th>
+<th>UDP</th>
+</tr>
+<tr>
+<td>Connection-oriented protocol.</td>
+<td>Connectionless protocol.</td>
+</tr>
+<tr>
+<td>Provides reliable data delivery.</td>
+<td>Does not guarantee delivery.</td>
+</tr>
+<tr>
+<td>Uses acknowledgements.</td>
+<td>Does not use acknowledgements in the same way.</td>
+</tr>
+<tr>
+<td>Suitable for reliable data transfer.</td>
+<td>Useful for applications needing low overhead.</td>
+</tr>
+</table>
+</section>
+
+<section id="analysis">
+<h2>Performance Analysis</h2>
+<div class="cards">
+<div class="card">
+<h3>Packet Loss</h3>
+<p>Measures packets that fail to reach their destination.</p>
+</div>
+<div class="card">
+<h3>Delay</h3>
+<p>Measures the time taken for data to travel across a network.</p>
+</div>
+<div class="card">
+<h3>Bandwidth</h3>
+<p>Represents the available data transmission capacity.</p>
+</div>
+<div class="card">
+<h3>Throughput</h3>
+<p>Measures the actual successful data transfer rate.</p>
+</div>
+</div>
+<p>Actual performance measurements and comparison charts will be
+added after completing the simulation tests.</p>
+</section>
+
+<section>
+<h2>Testing and Evaluation</h2>
+<ul>
+<li>Topology validation.</li>
+<li>Network connectivity testing.</li>
+<li>Packet loss testing.</li>
+<li>Delay measurement.</li>
+<li>Throughput measurement.</li>
+<li>TCP and UDP comparison.</li>
+<li>Repeatability testing.</li>
+</ul>
+</section>
+
+<section id="conclusion">
+<h2>Expected Results and Conclusion</h2>
+<p>
+The project aims to compare Star, Bus, Ring and Mesh topologies
+using simulation results. It will analyse network performance
+and examine differences between TCP and UDP communication.
+The findings will help identify suitable network designs
+for different networking situations.
+</p>
+</section>
+
+<section>
+<h2>Student Information</h2>
+<p><strong>Student Name:</strong> Sandhya Kale</p>
+<p><strong>University:</strong> University of East London</p>
+<p><strong>Programme:</strong> Computer Science</p>
+<p><strong>Project:</strong> Network Simulation and Performance Analysis</p>
+</section>
+
+</div>
+
+<footer>
+<p>Network Simulation and Performance Analysis</p>
+<p>Placement Year Project | University of East London</p>
+</footer>
+
+</body>
+</html>
